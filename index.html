@@ -29,9 +29,15 @@
     .navlinks a{margin:0 10px;font-weight:600;color:#d9e2ff}
     .navlinks .cta{color:#081226;font-weight:700}
     .cta{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#081226;border:0;padding:10px 14px;border-radius:12px;font-weight:700;display:inline-block}
-    .hero{padding:72px 0 40px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+    .hero{padding:72px 0 40px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:stretch}
     .card{background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:22px}
-    h1{font-size:40px;line-height:1.1;margin:0 0 12px}
+    h1{font-size:clamp(30px,5vw,46px);line-height:1.15;margin:0;text-wrap:balance}
+    .intro{display:flex;flex-direction:column;justify-content:center;gap:20px;padding:32px}
+    .intro .chips{margin:0}
+    .lead{font-size:18px;line-height:1.6;margin:0;max-width:56ch}
+    .actions{display:flex;flex-wrap:wrap;gap:12px}
+    .cta-outline{color:var(--text);padding:9px 14px;border:1px solid rgba(255,255,255,.25);border-radius:12px;font-weight:700;display:inline-block}
+    @media (max-width:600px){.intro{padding:22px}.lead{font-size:16px}}
     .muted{color:var(--muted)}
     .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
     .chip{padding:6px 10px;border-radius:999px;background:rgba(122,162,255,.15);border:1px solid rgba(122,162,255,.35);font-size:13px}
@@ -49,7 +55,6 @@
     @media (max-width:900px){.hero{grid-template-columns:1fr}.cols{grid-template-columns:1fr}}
     .small{font-size:12px;color:#94a0c7}
     .list{margin:0;padding-left:16px}
-    .badge{font-size:12px;padding:6px 8px;border-radius:999px;border:1px solid rgba(255,255,255,.15);display:inline-block}
   </style>
 </head>
 <body>
@@ -88,19 +93,19 @@
 
   <main class="container">
     <section class="hero">
-      <div class="card">
-        <h1>Independent Game Studio crafting <span class="badge">smooth controls</span> and <span class="badge">polished feel</span>.</h1>
-        <p class="muted">Hi! We’re <strong>Gameplay Synthesis</strong>, a team building mobile games for Android with a focus on intuitive controls, performance, and player retention.</p>
+      <div class="card intro">
+        <h1>Mobile games that are easy to start and hard to put down</h1>
+        <p class="muted lead">Gameplay Synthesis is an independent studio making puzzle, simulation, and casual games for Android, with simple controls and smooth performance.</p>
         <div class="chips">
-          <span class="chip">Unity • C#</span>
-          <span class="chip">Android</span>
-          <span class="chip">Play Games Services</span>
-          <span class="chip">AdMob / IAP</span>
+          <span class="chip">Puzzle</span>
+          <span class="chip">Simulation</span>
+          <span class="chip">Casual</span>
+          <span class="chip">Sports</span>
         </div>
-        <p>
-          <a class="cta" href="#games">See Games</a>
-          &nbsp;&nbsp;<a href="privacy-policy.html">Privacy Policy</a>
-        </p>
+        <div class="actions">
+          <a class="cta" href="#games">See our games</a>
+          <a class="cta-outline" href="#contact">Get in touch</a>
+        </div>
       </div>
       <div class="card">
         <h3 style="margin-top:0">Latest Release</h3>
@@ -160,8 +165,28 @@
           <p class="muted">Take the judge’s seat, size up each character, and decide their fate.</p>
           <p><a href="https://play.google.com/store/apps/details?id=com.gps.jailorrelease" target="_blank" rel="noopener noreferrer" aria-label="Jail Or Bail on Google Play">View on Google Play</a></p>
         </article>
+        <article class="card game-card">
+          <div class="game-shot"><img src="icons/tricky-kitchen.jpg" alt="Tricky Kitchen icon" width="256" height="256" loading="lazy" /></div>
+          <h3>Tricky Kitchen</h3>
+          <p class="small">Puzzle</p>
+          <p class="muted">Solve short kitchen stories full of funny moments and unexpected answers.</p>
+          <p><a href="https://play.google.com/store/apps/details?id=com.gps.trickyfoodpuzzle" target="_blank" rel="noopener noreferrer" aria-label="Tricky Kitchen on Google Play">View on Google Play</a></p>
+        </article>
+        <article class="card game-card">
+          <div class="game-shot"><img src="icons/emoji-match.jpg" alt="Emoji Match icon" width="256" height="256" loading="lazy" /></div>
+          <h3>Emoji Match</h3>
+          <p class="small">Casual</p>
+          <p class="muted">Move colorful emojis between ropes and sort them into matching sets.</p>
+          <p><a href="https://play.google.com/store/apps/details?id=com.gps.emojissorting" target="_blank" rel="noopener noreferrer" aria-label="Emoji Match on Google Play">View on Google Play</a></p>
+        </article>
+        <article class="card game-card">
+          <div class="game-shot"><img src="icons/hidden-hunt.jpg" alt="Hidden Hunt icon" width="256" height="256" loading="lazy" /></div>
+          <h3>Hidden Hunt</h3>
+          <p class="small">Puzzle</p>
+          <p class="muted">Search detailed scenes for hidden objects and clues to crack each mystery.</p>
+          <p><a href="https://play.google.com/store/apps/details?id=com.gps.hiddenobjects" target="_blank" rel="noopener noreferrer" aria-label="Hidden Hunt on Google Play">View on Google Play</a></p>
+        </article>
       </div>
-      <p><a href="https://play.google.com/store/apps/dev?id=4737812768037502868" target="_blank" rel="noopener noreferrer">More games on Google Play</a></p>
     </section>
 
     <section id="about" class="cols">
