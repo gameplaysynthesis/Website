@@ -40,6 +40,8 @@
     .game-card{transition:transform .2s ease}
     .game-card:hover{transform:translateY(-4px)}
     .game-shot{aspect-ratio:16/9;border-radius:14px;background:linear-gradient(135deg,#202855,#121632);display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.06);font-weight:700;color:#cfe0ff}
+    .games .game-shot{aspect-ratio:4/3}
+    .game-shot img{height:88%;width:auto;max-height:240px;border-radius:22%}
     section{padding:36px 0}
     .section-title{font-size:24px;margin:0 0 14px}
     footer{border-top:1px solid rgba(255,255,255,.08);padding:26px 0;color:#b8c2e4}
@@ -102,7 +104,8 @@
       </div>
       <div class="card">
         <h3 style="margin-top:0">Latest Release</h3>
-        <div class="game-shot">Juicy Swipe: Slice It Right</div>
+        <div class="game-shot"><img src="icons/juicy-swipe.png" alt="Juicy Swipe icon" width="256" height="256" /></div>
+        <h3>Juicy Swipe: Slice It Right</h3>
         <ul class="list">
           <li>Slice fruit with simple swipes</li>
           <li>Crush the pieces into fresh juice and fill your glasses</li>
@@ -116,32 +119,37 @@
       <h2 class="section-title">Games</h2>
       <div class="grid games">
         <article class="card game-card">
-          <div class="game-shot">Puzzle</div>
+          <div class="game-shot"><img src="icons/tricky-mind.jpg" alt="Tricky Mind icon" width="256" height="256" loading="lazy" /></div>
           <h3>Tricky Mind</h3>
+          <p class="small">Puzzle</p>
           <p class="muted">Brain teasers full of hidden clues, clever twists, and surprising solutions.</p>
           <p><a href="https://play.google.com/store/apps/details?id=com.puzzle.annoying.tricky.move" target="_blank" rel="noopener noreferrer" aria-label="Tricky Mind on Google Play">View on Google Play</a></p>
         </article>
         <article class="card game-card">
-          <div class="game-shot">Sports</div>
+          <div class="game-shot"><img src="icons/frenzy-throw.jpg" alt="Frenzy Throw icon" width="256" height="256" loading="lazy" /></div>
           <h3>Frenzy Throw</h3>
+          <p class="small">Sports</p>
           <p class="muted">Aim, time your throws, and use physics props to beat each ball challenge.</p>
           <p><a href="https://play.google.com/store/apps/details?id=com.gps.onethrow" target="_blank" rel="noopener noreferrer" aria-label="Frenzy Throw on Google Play">View on Google Play</a></p>
         </article>
         <article class="card game-card">
-          <div class="game-shot">Simulation</div>
+          <div class="game-shot"><img src="icons/tricky-parking-drive.jpg" alt="Tricky Parking Drive icon" width="256" height="256" loading="lazy" /></div>
           <h3>Tricky Parking Drive</h3>
+          <p class="small">Simulation</p>
           <p class="muted">Drive and park cars, trucks, and buses through quick precision challenges.</p>
           <p><a href="https://play.google.com/store/apps/details?id=com.gps.vehicledriver" target="_blank" rel="noopener noreferrer" aria-label="Tricky Parking Drive on Google Play">View on Google Play</a></p>
         </article>
         <article class="card game-card">
-          <div class="game-shot">Puzzle</div>
+          <div class="game-shot"><img src="icons/mystery-scenes.jpg" alt="Mystery Scenes icon" width="256" height="256" loading="lazy" /></div>
           <h3>Mystery Scenes</h3>
+          <p class="small">Puzzle</p>
           <p class="muted">Compare two nearly identical pictures and find the hidden differences.</p>
           <p><a href="https://play.google.com/store/apps/details?id=com.gps.findit" target="_blank" rel="noopener noreferrer" aria-label="Mystery Scenes on Google Play">View on Google Play</a></p>
         </article>
         <article class="card game-card">
-          <div class="game-shot">Simulation</div>
+          <div class="game-shot"><img src="icons/jail-or-bail.jpg" alt="Jail Or Bail icon" width="256" height="256" loading="lazy" /></div>
           <h3>Jail Or Bail</h3>
+          <p class="small">Simulation</p>
           <p class="muted">Take the judge’s seat, size up each character, and decide their fate.</p>
           <p><a href="https://play.google.com/store/apps/details?id=com.gps.jailorrelease" target="_blank" rel="noopener noreferrer" aria-label="Jail Or Bail on Google Play">View on Google Play</a></p>
         </article>
